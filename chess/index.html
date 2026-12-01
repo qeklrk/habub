@@ -1071,7 +1071,9 @@ $('edSave').onclick = () => {
 };
 $('edDelete').onclick = () => {
   const d = ed.def; if (!d || d.builtin) return;
-  if (!confirm(`Delete “${d.name}”? Setups using it will lose those pieces.`)) return;
+  const btn = $('edDelete');
+  if (!btn.dataset.armed) { btn.dataset.armed = '1'; btn.textContent = 'Click again to delete'; setTimeout(() => { delete btn.dataset.armed; btn.textContent = 'Delete'; }, 3000); return; }
+  delete btn.dataset.armed; btn.textContent = 'Delete';
   customs = customs.filter(c => c.id !== d.id); store.set('cf_pieces', customs);
   rebuildDefs(); ed.def = null; ed.id = null; openPiece('N');
 };
