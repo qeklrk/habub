@@ -27,3 +27,18 @@ Open `deepwild/index.html` in any browser. No install, no build. Works with keyb
 - Health upgrades (Vigor Roots), healing tonics, treasure pots, auto-save.
 
 Controls: **A/D** move · **Space/W** jump · **S** drop through platforms · **Left mouse** use the selected item (mine, swing, place, eat) · **1–0 / wheel** hotbar · **E** bag & crafting · **M** sound · **H** hints · **Esc** menu.
+
+---
+
+# ♞ Chess Forge
+
+Chess where you can design your own pieces with a built-in piece editor.
+
+Open `chess/index.html` in any browser. No install, no build.
+
+- **Full chess rules**: check, checkmate, stalemate, castling, en passant, promotion, 50-move rule and repetition.
+- **Play** against a friend on the same device or against the computer (Easy / Medium / Hard).
+- **Piece editor**: tap squares on a 9×9 grid to say where a piece can go. Each move can be a *jump* or a *slide* (keeps going until blocked), and can be move + capture, move only, or capture only. Mirror options fill in symmetric moves for you. Pieces can be made royal, castle, use pawn tricks or promote.
+- **Pictures from the web**: 8 piece sets downloaded from the lichess open-source project (`chess/pieces`, see `CREDITS.md`), a built-in Wikimedia Commons image search, any image link, your own uploads, or draw one yourself.
+- **Board setup**: place any pieces anywhere, save setups, and play them.
+- Comes with example fairy pieces (Amazon, Archbishop, Chancellor, Camel, Nightrider). Export and import your pieces to share them.
